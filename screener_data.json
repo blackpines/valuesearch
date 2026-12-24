@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-24 19:11:31",
+  "generated_at": "2026-12-25 04:25:27",
   "market_date": "2026-12-24",
   "market_date_display": "2026.12.24",
-  "run_time_display": "2026.12.24 19:11",
+  "run_time_display": "2026.12.25 04:25",
   "financial_data_date": "2026-12-23 10:05:23",
   "total_stocks": 2025,
-  "usd_krw_rate": 1335.2,
+  "usd_krw_rate": 1333.58,
   "stocks": [
     {
       "name": "동화약품",
@@ -835,7 +835,7 @@
       "isFinancial": false,
       "majorShareholderRate": 0.0,
       "treasuryShareRatio": 0,
-      "price": 65700,
+      "price": 65600,
       "mcap": 0,
       "per": 0.0,
       "pbr": 0.0,
@@ -1262,7 +1262,7 @@
       "mcap": 93967,
       "per": 37.6,
       "pbr": 4.26,
-      "avgTradingValue20": 771,
+      "avgTradingValue20": 772,
       "majorShType": "P",
       "majorShAge": 64
     },
@@ -1387,7 +1387,7 @@
       "isFinancial": false,
       "majorShareholderRate": 0.0,
       "treasuryShareRatio": 0,
-      "price": 238500,
+      "price": 240500,
       "mcap": 0,
       "per": 0.0,
       "pbr": 0.0,
@@ -2225,7 +2225,7 @@
       "mcap": 592,
       "per": 3.2,
       "pbr": 0.35,
-      "avgTradingValue20": 0,
+      "avgTradingValue20": 1,
       "majorShType": "C",
       "majorShAge": null
     },
@@ -2507,7 +2507,7 @@
       "mcap": 44170,
       "per": 329.6,
       "pbr": 14.69,
-      "avgTradingValue20": 226,
+      "avgTradingValue20": 227,
       "majorShType": "C",
       "majorShAge": null
     },
@@ -5049,7 +5049,7 @@
       "mcap": 8326093,
       "per": 4.4,
       "pbr": 2.69,
-      "avgTradingValue20": 41164,
+      "avgTradingValue20": 41184,
       "majorShType": "C",
       "majorShAge": null
     },
@@ -6290,7 +6290,7 @@
       "isFinancial": false,
       "majorShareholderRate": 0.0,
       "treasuryShareRatio": 0,
-      "price": 390500,
+      "price": 390000,
       "mcap": 0,
       "per": 0.0,
       "pbr": 0.0,
@@ -7964,7 +7964,7 @@
       "isFinancial": false,
       "majorShareholderRate": 0.0,
       "treasuryShareRatio": 0,
-      "price": 62500,
+      "price": 62100,
       "mcap": 0,
       "per": 0.0,
       "pbr": 0.0,
@@ -8948,7 +8948,7 @@
       "mcap": 873,
       "per": 17.4,
       "pbr": 1.58,
-      "avgTradingValue20": 35,
+      "avgTradingValue20": 36,
       "majorShType": "P",
       "majorShAge": 48
     },
@@ -10341,7 +10341,7 @@
       "mcap": 1377,
       "per": 0.0,
       "pbr": 0.0,
-      "avgTradingValue20": 5517,
+      "avgTradingValue20": 5520,
       "majorShType": "",
       "majorShAge": null
     },
@@ -13153,7 +13153,7 @@
       "mcap": 1848,
       "per": 45.9,
       "pbr": 2.74,
-      "avgTradingValue20": 39,
+      "avgTradingValue20": 40,
       "majorShType": "P",
       "majorShAge": 60
     },
@@ -19641,7 +19641,7 @@
       "isFinancial": false,
       "majorShareholderRate": 0.0,
       "treasuryShareRatio": 0,
-      "price": 11140,
+      "price": 11150,
       "mcap": 0,
       "per": 0.0,
       "pbr": 0.0,
@@ -23694,7 +23694,7 @@
       "isFinancial": false,
       "majorShareholderRate": 0.0,
       "treasuryShareRatio": 0,
-      "price": 4100,
+      "price": 4105,
       "mcap": 0,
       "per": 0.0,
       "pbr": 0.0,
@@ -24530,7 +24530,7 @@
       "isFinancial": false,
       "majorShareholderRate": 0.0,
       "treasuryShareRatio": 0,
-      "price": 19500,
+      "price": 19540,
       "mcap": 0,
       "per": 0.0,
       "pbr": 0.0,
@@ -24659,7 +24659,7 @@
       "isFinancial": false,
       "majorShareholderRate": 0.0,
       "treasuryShareRatio": 0,
-      "price": 18610,
+      "price": 18790,
       "mcap": 0,
       "per": 0.0,
       "pbr": 0.0,
@@ -24929,7 +24929,7 @@
       "isFinancial": false,
       "majorShareholderRate": 0.0,
       "treasuryShareRatio": 0,
-      "price": 63900,
+      "price": 64400,
       "mcap": 0,
       "per": 0.0,
       "pbr": 0.0,
@@ -25922,7 +25922,7 @@
       "mcap": 151475,
       "per": 338.8,
       "pbr": 3.8,
-      "avgTradingValue20": 516,
+      "avgTradingValue20": 517,
       "majorShType": "C",
       "majorShAge": null
     },
@@ -27034,7 +27034,7 @@
       "isFinancial": false,
       "majorShareholderRate": 0.0,
       "treasuryShareRatio": 0,
-      "price": 25600,
+      "price": 25750,
       "mcap": 0,
       "per": 0.0,
       "pbr": 0.0,
@@ -27602,7 +27602,7 @@
       "mcap": 42569,
       "per": 84.7,
       "pbr": 0.22,
-      "avgTradingValue20": 146,
+      "avgTradingValue20": 147,
       "majorShType": "C",
       "majorShAge": null
     },
@@ -33660,7 +33660,7 @@
       "isFinancial": false,
       "majorShareholderRate": 0.0,
       "treasuryShareRatio": 0,
-      "price": 68200,
+      "price": 68100,
       "mcap": 0,
       "per": 0.0,
       "pbr": 0.0,
@@ -33805,7 +33805,7 @@
       "mcap": 664318,
       "per": 11.3,
       "pbr": 0.73,
-      "avgTradingValue20": 2062,
+      "avgTradingValue20": 2066,
       "majorShType": "C",
       "majorShAge": null
     },
@@ -33930,7 +33930,7 @@
       "isFinancial": false,
       "majorShareholderRate": 0.0,
       "treasuryShareRatio": 0,
-      "price": 161600,
+      "price": 162000,
       "mcap": 0,
       "per": 0.0,
       "pbr": 0.0,
@@ -34188,7 +34188,7 @@
       "isFinancial": false,
       "majorShareholderRate": 0.0,
       "treasuryShareRatio": 0,
-      "price": 158000,
+      "price": 158100,
       "mcap": 0,
       "per": 0.0,
       "pbr": 0.0,
@@ -34897,7 +34897,7 @@
       "mcap": 221480,
       "per": 19.0,
       "pbr": 0.38,
-      "avgTradingValue20": 622,
+      "avgTradingValue20": 623,
       "majorShType": "C",
       "majorShAge": null
     },
@@ -37297,7 +37297,7 @@
       "mcap": 10722075,
       "per": 5.7,
       "pbr": 1.99,
-      "avgTradingValue20": 31879,
+      "avgTradingValue20": 31905,
       "majorShType": "C",
       "majorShAge": null
     },
@@ -37422,11 +37422,11 @@
       "isFinancial": false,
       "majorShareholderRate": 0.0,
       "treasuryShareRatio": 0,
-      "price": 157200,
+      "price": 157300,
       "mcap": 0,
       "per": 0.0,
       "pbr": 0.0,
-      "avgTradingValue20": 6335,
+      "avgTradingValue20": 6346,
       "majorShType": "",
       "majorShAge": null
     },
@@ -37692,7 +37692,7 @@
       "isFinancial": false,
       "majorShareholderRate": 0.0,
       "treasuryShareRatio": 0,
-      "price": 21450,
+      "price": 21550,
       "mcap": 0,
       "per": 0.0,
       "pbr": 0.0,
@@ -39531,7 +39531,7 @@
       "mcap": 8571,
       "per": 66.3,
       "pbr": 6.01,
-      "avgTradingValue20": 584,
+      "avgTradingValue20": 586,
       "majorShType": "C",
       "majorShAge": null
     },
@@ -39672,7 +39672,7 @@
       "mcap": 28114,
       "per": 20.7,
       "pbr": 0.59,
-      "avgTradingValue20": 298,
+      "avgTradingValue20": 299,
       "majorShType": "P",
       "majorShAge": 78
     },
@@ -40095,7 +40095,7 @@
       "mcap": 330841,
       "per": 57.1,
       "pbr": 1.41,
-      "avgTradingValue20": 2310,
+      "avgTradingValue20": 2311,
       "majorShType": "C",
       "majorShAge": null
     },
@@ -40220,7 +40220,7 @@
       "isFinancial": false,
       "majorShareholderRate": 0.0,
       "treasuryShareRatio": 0,
-      "price": 182700,
+      "price": 183100,
       "mcap": 0,
       "per": 0.0,
       "pbr": 0.0,
@@ -41054,7 +41054,7 @@
       "isFinancial": false,
       "majorShareholderRate": 0.0,
       "treasuryShareRatio": 0,
-      "price": 9300,
+      "price": 9360,
       "mcap": 0,
       "per": 0.0,
       "pbr": 0.0,
@@ -46125,9 +46125,9 @@
       "reportShort": "3Q 2026.09",
       "currency": "USD",
       "rev": [
-        2530,
-        2021,
-        2020
+        2527,
+        2018,
+        2017
       ],
       "op": [
         97,
@@ -46141,7 +46141,7 @@
       ],
       "cashEq": 175,
       "shortFin": 0,
-      "otherCurrentFinAssets": 359,
+      "otherCurrentFinAssets": 358,
       "fvtplCurrent": 0,
       "shortInv": 0,
       "equityInvest": 0,
@@ -46163,12 +46163,12 @@
       "wrtBondsNc": 0,
       "redeemPrefCur": 0,
       "redeemPrefNc": 0,
-      "equity": 1201,
-      "equityPriorYear": 1245,
-      "equityPrevQ": 1234,
-      "equityParent": 1201,
-      "equityParentPriorYear": 1245,
-      "equityParentPrevQ": 1234,
+      "equity": 1199,
+      "equityPriorYear": 1244,
+      "equityPrevQ": 1233,
+      "equityParent": 1199,
+      "equityParentPriorYear": 1244,
+      "equityParentPrevQ": 1233,
       "ocf": [
         404,
         159,
@@ -46208,9 +46208,9 @@
       "ttmLabel": "TTM(2026.9M+2025AR-2025.9M)",
       "qPeriod": "2026.3Q",
       "qRev": [
-        735,
-        607,
-        597
+        734,
+        606,
+        596
       ],
       "qOp": [
         35,
@@ -46225,10 +46225,10 @@
       "qOCF": [
         -93,
         null,
-        -80
+        -79
       ],
       "ocfCum": [
-        -112,
+        -111,
         33
       ],
       "qGrowth": {
@@ -46249,7 +46249,7 @@
       "treasuryShareRatio": 3.15,
       "price": 1322,
       "mcap": 1020,
-      "per": 35.2,
+      "per": 35.3,
       "pbr": 0.82,
       "avgTradingValue20": 4,
       "majorShType": "C",
@@ -47383,7 +47383,7 @@
       "mcap": 699133,
       "per": 57.8,
       "pbr": 6.93,
-      "avgTradingValue20": 6806,
+      "avgTradingValue20": 6810,
       "majorShType": "C",
       "majorShAge": null
     },
@@ -48069,7 +48069,7 @@
       "mcap": 10885,
       "per": 0.0,
       "pbr": 0.0,
-      "avgTradingValue20": 8354,
+      "avgTradingValue20": 8364,
       "majorShType": "",
       "majorShAge": null
     },
@@ -51314,7 +51314,7 @@
       "mcap": 234150,
       "per": 50.5,
       "pbr": 9.25,
-      "avgTradingValue20": 1102,
+      "avgTradingValue20": 1103,
       "majorShType": "C",
       "majorShAge": 73,
       "majorShVia": "구자열",
@@ -51457,7 +51457,7 @@
       "mcap": 206016,
       "per": 18.8,
       "pbr": 1.9,
-      "avgTradingValue20": 202,
+      "avgTradingValue20": 203,
       "majorShType": "C",
       "majorShAge": null
     },
@@ -51739,7 +51739,7 @@
       "mcap": 20959,
       "per": 0.0,
       "pbr": 18.62,
-      "avgTradingValue20": 845,
+      "avgTradingValue20": 846,
       "majorShType": "C",
       "majorShAge": null
     },
@@ -53297,7 +53297,7 @@
       "mcap": 107291,
       "per": 62.8,
       "pbr": 0.97,
-      "avgTradingValue20": 274,
+      "avgTradingValue20": 275,
       "majorShType": "C",
       "majorShAge": null
     },
@@ -53422,7 +53422,7 @@
       "isFinancial": false,
       "majorShareholderRate": 0.0,
       "treasuryShareRatio": 0,
-      "price": 62000,
+      "price": 62300,
       "mcap": 0,
       "per": 0.0,
       "pbr": 0.0,
@@ -53849,7 +53849,7 @@
       "mcap": 86967,
       "per": 13.8,
       "pbr": 1.41,
-      "avgTradingValue20": 598,
+      "avgTradingValue20": 600,
       "majorShType": "C",
       "majorShAge": null
     },
@@ -69664,7 +69664,7 @@
       "mcap": 232824,
       "per": 36.9,
       "pbr": 2.31,
-      "avgTradingValue20": 1692,
+      "avgTradingValue20": 1694,
       "majorShType": "C",
       "majorShAge": null
     },
@@ -72063,7 +72063,7 @@
       "mcap": 23198,
       "per": 170.3,
       "pbr": 1.43,
-      "avgTradingValue20": 119,
+      "avgTradingValue20": 120,
       "majorShType": "C",
       "majorShAge": null
     },
@@ -75584,7 +75584,7 @@
       "mcap": 1420,
       "per": 897.3,
       "pbr": 1.71,
-      "avgTradingValue20": 19,
+      "avgTradingValue20": 20,
       "majorShType": "P",
       "majorShAge": 78
     },
@@ -79818,7 +79818,7 @@
       "mcap": 6215,
       "per": 24.9,
       "pbr": 2.18,
-      "avgTradingValue20": 457,
+      "avgTradingValue20": 460,
       "majorShType": "C",
       "majorShAge": null
     },
@@ -82636,7 +82636,7 @@
       "mcap": 21549,
       "per": 56.7,
       "pbr": 2.07,
-      "avgTradingValue20": 973,
+      "avgTradingValue20": 974,
       "majorShType": "C",
       "majorShAge": null
     },
@@ -83627,7 +83627,7 @@
       "mcap": 33961,
       "per": 37.0,
       "pbr": 6.03,
-      "avgTradingValue20": 259,
+      "avgTradingValue20": 260,
       "majorShType": "P",
       "majorShAge": 74
     },
@@ -85180,7 +85180,7 @@
       "mcap": 556000,
       "per": 19.4,
       "pbr": 0.41,
-      "avgTradingValue20": 787,
+      "avgTradingValue20": 788,
       "majorShType": "C",
       "majorShAge": null
     },
@@ -86311,7 +86311,7 @@
       "mcap": 4840,
       "per": 5.3,
       "pbr": 0.92,
-      "avgTradingValue20": 82,
+      "avgTradingValue20": 83,
       "majorShType": "P",
       "majorShAge": 80
     },
@@ -88144,7 +88144,7 @@
       "mcap": 352309,
       "per": 162.0,
       "pbr": 4.72,
-      "avgTradingValue20": 1338,
+      "avgTradingValue20": 1339,
       "majorShType": "C",
       "majorShAge": 64,
       "majorShVia": "박정원",
@@ -88994,7 +88994,7 @@
       "mcap": 387889,
       "per": 3.0,
       "pbr": 0.72,
-      "avgTradingValue20": 1014,
+      "avgTradingValue20": 1015,
       "majorShType": "P",
       "majorShAge": 66
     },
@@ -95053,7 +95053,7 @@
       "mcap": 65957,
       "per": 238.4,
       "pbr": 10.52,
-      "avgTradingValue20": 1869,
+      "avgTradingValue20": 1871,
       "majorShType": "P",
       "majorShAge": 67
     },
@@ -103389,7 +103389,7 @@
       "mcap": 3037,
       "per": 62.5,
       "pbr": 5.76,
-      "avgTradingValue20": 544,
+      "avgTradingValue20": 545,
       "majorShType": "P",
       "majorShAge": 56
     },
@@ -104235,7 +104235,7 @@
       "mcap": 13181,
       "per": 4.2,
       "pbr": 2.72,
-      "avgTradingValue20": 486,
+      "avgTradingValue20": 487,
       "majorShType": "C",
       "majorShAge": null
     },
@@ -107339,7 +107339,7 @@
       "mcap": 49019,
       "per": 0.0,
       "pbr": 1.3,
-      "avgTradingValue20": 336,
+      "avgTradingValue20": 337,
       "majorShType": "C",
       "majorShAge": null
     },
@@ -110162,7 +110162,7 @@
       "mcap": 833,
       "per": 6.0,
       "pbr": 0.76,
-      "avgTradingValue20": 101,
+      "avgTradingValue20": 102,
       "majorShType": "P",
       "majorShAge": 42
     },
@@ -111292,7 +111292,7 @@
       "mcap": 6732,
       "per": 16.9,
       "pbr": 1.85,
-      "avgTradingValue20": 226,
+      "avgTradingValue20": 227,
       "majorShType": "P",
       "majorShAge": 63
     },
@@ -112547,7 +112547,7 @@
       "isFinancial": false,
       "majorShareholderRate": 0.0,
       "treasuryShareRatio": 0,
-      "price": 95300,
+      "price": 93800,
       "mcap": 0,
       "per": 0.0,
       "pbr": 0.0,
@@ -112819,7 +112819,7 @@
       "isFinancial": false,
       "majorShareholderRate": 0.0,
       "treasuryShareRatio": 0,
-      "price": 116600,
+      "price": 116800,
       "mcap": 0,
       "per": 0.0,
       "pbr": 0.0,
@@ -116924,7 +116924,7 @@
       "mcap": 39610,
       "per": 88.5,
       "pbr": 8.38,
-      "avgTradingValue20": 2310,
+      "avgTradingValue20": 2312,
       "majorShType": "",
       "majorShAge": null
     },
@@ -119464,7 +119464,7 @@
       "mcap": 821,
       "per": 22.7,
       "pbr": 0.49,
-      "avgTradingValue20": 102,
+      "avgTradingValue20": 103,
       "majorShType": "P",
       "majorShAge": 62
     },
@@ -125253,7 +125253,7 @@
       "mcap": 100858,
       "per": 22.0,
       "pbr": 3.34,
-      "avgTradingValue20": 2162,
+      "avgTradingValue20": 2164,
       "majorShType": "C",
       "majorShAge": 48,
       "majorShVia": "구광모",
@@ -127797,7 +127797,7 @@
       "mcap": 288887,
       "per": 24.2,
       "pbr": 1.29,
-      "avgTradingValue20": 1276,
+      "avgTradingValue20": 1277,
       "majorShType": "C",
       "majorShAge": 48,
       "majorShVia": "구광모",
@@ -131318,7 +131318,7 @@
       "mcap": 493275,
       "per": 37.4,
       "pbr": 2.8,
-      "avgTradingValue20": 1061,
+      "avgTradingValue20": 1062,
       "majorShType": "C",
       "majorShAge": null
     },
@@ -133421,7 +133421,7 @@
       "isFinancial": false,
       "majorShareholderRate": 0.0,
       "treasuryShareRatio": 0,
-      "price": 119200,
+      "price": 118600,
       "mcap": 0,
       "per": 0.0,
       "pbr": 0.0,
@@ -136249,7 +136249,7 @@
       "mcap": 6283,
       "per": 10.8,
       "pbr": 1.2,
-      "avgTradingValue20": 48,
+      "avgTradingValue20": 49,
       "majorShType": "C",
       "majorShAge": 72,
       "majorShVia": "이용한",
@@ -139058,7 +139058,7 @@
       "isFinancial": false,
       "majorShareholderRate": 0.0,
       "treasuryShareRatio": 0,
-      "price": 52200,
+      "price": 51900,
       "mcap": 0,
       "per": 0.0,
       "pbr": 0.0,
@@ -140903,7 +140903,7 @@
       "mcap": 17170,
       "per": 6.2,
       "pbr": 3.27,
-      "avgTradingValue20": 372,
+      "avgTradingValue20": 373,
       "majorShType": "P",
       "majorShAge": 65
     },
@@ -146271,7 +146271,7 @@
       "mcap": 93414,
       "per": 0.0,
       "pbr": 4.25,
-      "avgTradingValue20": 455,
+      "avgTradingValue20": 456,
       "majorShType": "",
       "majorShAge": null
     },
@@ -146694,7 +146694,7 @@
       "mcap": 307563,
       "per": 7.3,
       "pbr": 0.65,
-      "avgTradingValue20": 1117,
+      "avgTradingValue20": 1118,
       "majorShType": "C",
       "majorShAge": null
     },
@@ -151048,7 +151048,7 @@
       "isFinancial": false,
       "majorShareholderRate": 0.0,
       "treasuryShareRatio": 0,
-      "price": 38700,
+      "price": 38850,
       "mcap": 0,
       "per": 0.0,
       "pbr": 0.0,
@@ -151193,7 +151193,7 @@
       "mcap": 6759,
       "per": 13.5,
       "pbr": 0.85,
-      "avgTradingValue20": 99,
+      "avgTradingValue20": 100,
       "majorShType": "P",
       "majorShAge": 66
     },
@@ -151475,7 +151475,7 @@
       "mcap": 7964,
       "per": 0.0,
       "pbr": 6.77,
-      "avgTradingValue20": 357,
+      "avgTradingValue20": 358,
       "majorShType": "C",
       "majorShAge": null
     },
@@ -159220,7 +159220,7 @@
       "isFinancial": false,
       "majorShareholderRate": 0.0,
       "treasuryShareRatio": 0,
-      "price": 52100,
+      "price": 51900,
       "mcap": 0,
       "per": 0.0,
       "pbr": 0.0,
@@ -159790,7 +159790,7 @@
       "mcap": 28121,
       "per": 0.0,
       "pbr": 0.45,
-      "avgTradingValue20": 81,
+      "avgTradingValue20": 82,
       "majorShType": "C",
       "majorShAge": null
     },
@@ -159915,7 +159915,7 @@
       "isFinancial": false,
       "majorShareholderRate": 0.0,
       "treasuryShareRatio": 0,
-      "price": 105200,
+      "price": 105900,
       "mcap": 0,
       "per": 0.0,
       "pbr": 0.0,
@@ -162463,7 +162463,7 @@
       "mcap": 12324,
       "per": 65.4,
       "pbr": 3.25,
-      "avgTradingValue20": 704,
+      "avgTradingValue20": 705,
       "majorShType": "C",
       "majorShAge": null
     },
@@ -174182,7 +174182,7 @@
       "mcap": 830,
       "per": 0.0,
       "pbr": 0.72,
-      "avgTradingValue20": 38,
+      "avgTradingValue20": 39,
       "majorShType": "P",
       "majorShAge": 45
     },
@@ -174889,7 +174889,7 @@
       "mcap": 1765,
       "per": 0.0,
       "pbr": 0.63,
-      "avgTradingValue20": 3,
+      "avgTradingValue20": 4,
       "majorShType": "C",
       "majorShAge": 67,
       "majorShVia": "김영재",
@@ -177439,7 +177439,7 @@
       "mcap": 1500,
       "per": 14.5,
       "pbr": 1.12,
-      "avgTradingValue20": 273,
+      "avgTradingValue20": 274,
       "majorShType": "P",
       "majorShAge": 58
     },
@@ -178144,7 +178144,7 @@
       "mcap": 9032,
       "per": 0.0,
       "pbr": 6.32,
-      "avgTradingValue20": 110,
+      "avgTradingValue20": 111,
       "majorShType": "C",
       "majorShAge": null
     },
@@ -181823,7 +181823,7 @@
       "mcap": 3521,
       "per": 0.0,
       "pbr": 4.45,
-      "avgTradingValue20": 63,
+      "avgTradingValue20": 64,
       "majorShType": "",
       "majorShAge": null
     },
@@ -195086,7 +195086,7 @@
       "mcap": 795,
       "per": 12.3,
       "pbr": 0.84,
-      "avgTradingValue20": 68,
+      "avgTradingValue20": 69,
       "majorShType": "P",
       "majorShAge": 57
     },
@@ -201731,7 +201731,7 @@
       "mcap": 4596,
       "per": 6.5,
       "pbr": 0.91,
-      "avgTradingValue20": 15,
+      "avgTradingValue20": 16,
       "majorShType": "C",
       "majorShAge": null
     },
@@ -212453,36 +212453,36 @@
       "reportShort": "3Q 2026.09",
       "currency": "USD",
       "rev": [
-        83708,
-        82539,
-        87238
+        83606,
+        82439,
+        87132
       ],
       "op": [
-        8530,
-        6441,
-        7436
+        8520,
+        6434,
+        7427
       ],
       "ni": [
-        5515,
-        3777,
-        4661
+        5508,
+        3773,
+        4655
       ],
-      "cashEq": 19986,
+      "cashEq": 19962,
       "shortFin": 85,
       "otherCurrentFinAssets": 0,
       "fvtplCurrent": 0,
       "shortInv": 0,
       "equityInvest": 226,
-      "investProperty": 1072,
+      "investProperty": 1070,
       "fvtplNoncurrent": 0,
       "fvociCurrent": 0,
       "fvociNoncurrent": 0,
       "longInvest": 0,
-      "shortBorrow": 1167,
-      "curLongDebt": 932,
+      "shortBorrow": 1166,
+      "curLongDebt": 931,
       "shortBonds": 0,
-      "bonds": 666,
-      "longBorrow": 11178,
+      "bonds": 665,
+      "longBorrow": 11165,
       "convertBondsCur": 0,
       "convertBondsNc": 0,
       "exchBondsCur": 0,
@@ -212491,41 +212491,41 @@
       "wrtBondsNc": 0,
       "redeemPrefCur": 0,
       "redeemPrefNc": 0,
-      "equity": 69036,
-      "equityPriorYear": 66915,
-      "equityPrevQ": 66191,
-      "equityParent": 69036,
-      "equityParentPriorYear": 66915,
-      "equityParentPrevQ": 66191,
+      "equity": 68952,
+      "equityPriorYear": 66833,
+      "equityPrevQ": 66110,
+      "equityParent": 68952,
+      "equityParentPriorYear": 66833,
+      "equityParentPrevQ": 66110,
       "ocf": [
-        7119,
-        10981,
-        8512
+        7110,
+        10967,
+        8502
       ],
       "capex": [
-        -2686,
-        -2248,
-        -1592
+        -2683,
+        -2246,
+        -1590
       ],
-      "dividendPaid": 1808,
+      "dividendPaid": 1806,
       "dividendPaid3yr": [
-        1808,
-        1573,
-        1605
+        1806,
+        1571,
+        1604
       ],
-      "sharesBuyback": 1290,
+      "sharesBuyback": 1288,
       "sharesBuyback3yr": [
-        1290,
-        591,
+        1288,
+        590,
         26
       ],
-      "niParent": 3777,
+      "niParent": 3773,
       "niParent3yr": [
-        3777,
-        5515,
-        9425
+        3773,
+        5508,
+        9414
       ],
-      "niParentTTM": 4661,
+      "niParentTTM": 4655,
       "dividendTotal": 1627,
       "dividendTotal3yr": [
         1627,
@@ -212536,28 +212536,28 @@
       "ttmLabel": "TTM(2026.9M+2025AR-2025.9M)",
       "qPeriod": "2026.3Q",
       "qRev": [
-        23074,
-        21769,
-        20421
+        23046,
+        21743,
+        20397
       ],
       "qOp": [
-        1590,
-        2601,
-        1303
+        1588,
+        2598,
+        1302
       ],
       "qNI": [
-        902,
-        1780,
-        797
+        900,
+        1778,
+        796
       ],
       "qOCF": [
-        2352,
+        2349,
         null,
-        2224
+        2221
       ],
       "ocfCum": [
-        4658,
-        7127
+        4653,
+        7118
       ],
       "qGrowth": {
         "revQoQ": 6.0,
@@ -214698,7 +214698,7 @@
       "mcap": 103099,
       "per": 934.9,
       "pbr": 6.35,
-      "avgTradingValue20": 347,
+      "avgTradingValue20": 348,
       "majorShType": "C",
       "majorShAge": null
     },
@@ -222319,7 +222319,7 @@
       "mcap": 1356,
       "per": 0.0,
       "pbr": 3.42,
-      "avgTradingValue20": 751,
+      "avgTradingValue20": 752,
       "majorShType": "",
       "majorShAge": null
     },
@@ -224014,7 +224014,7 @@
       "mcap": 102819,
       "per": 0.0,
       "pbr": 78.57,
-      "avgTradingValue20": 1385,
+      "avgTradingValue20": 1386,
       "majorShType": "C",
       "majorShAge": null
     },
@@ -230371,7 +230371,7 @@
       "mcap": 204767,
       "per": 31.3,
       "pbr": 7.58,
-      "avgTradingValue20": 1110,
+      "avgTradingValue20": 1111,
       "majorShType": "C",
       "majorShAge": 58,
       "majorShVia": "조현준",
@@ -233763,7 +233763,7 @@
       "mcap": 136160,
       "per": 74.3,
       "pbr": 7.13,
-      "avgTradingValue20": 560,
+      "avgTradingValue20": 561,
       "majorShType": "C",
       "majorShAge": null
     },
@@ -237290,7 +237290,7 @@
       "mcap": 20916,
       "per": 254.7,
       "pbr": 12.88,
-      "avgTradingValue20": 249,
+      "avgTradingValue20": 250,
       "majorShType": "C",
       "majorShAge": null
     },
@@ -238138,7 +238138,7 @@
       "mcap": 698,
       "per": 0.0,
       "pbr": 1.92,
-      "avgTradingValue20": 5,
+      "avgTradingValue20": 6,
       "majorShType": "P",
       "majorShAge": 53
     },
@@ -239554,7 +239554,7 @@
       "mcap": 6386,
       "per": 48.9,
       "pbr": 7.16,
-      "avgTradingValue20": 169,
+      "avgTradingValue20": 170,
       "majorShType": "C",
       "majorShAge": 60,
       "majorShVia": "조덕수",
@@ -247870,7 +247870,7 @@
       "mcap": 7864,
       "per": 203.0,
       "pbr": 16.7,
-      "avgTradingValue20": 1625,
+      "avgTradingValue20": 1626,
       "majorShType": "C",
       "majorShAge": 60,
       "majorShVia": "김홍국",
@@ -259997,7 +259997,7 @@
       "mcap": 935341,
       "per": 2.2,
       "pbr": 1.41,
-      "avgTradingValue20": 4163,
+      "avgTradingValue20": 4164,
       "majorShType": "C",
       "majorShAge": 66,
       "majorShVia": "최태원",
@@ -271281,7 +271281,7 @@
       "mcap": 4782,
       "per": 0.0,
       "pbr": 10.49,
-      "avgTradingValue20": 863,
+      "avgTradingValue20": 864,
       "majorShType": "P",
       "majorShAge": 50
     },
@@ -275372,7 +275372,7 @@
       "mcap": 7592,
       "per": 0.0,
       "pbr": 4.42,
-      "avgTradingValue20": 192,
+      "avgTradingValue20": 193,
       "majorShType": "P",
       "majorShAge": 52
     },
@@ -278333,7 +278333,7 @@
       "mcap": 8737,
       "per": 0.0,
       "pbr": 21.45,
-      "avgTradingValue20": 194,
+      "avgTradingValue20": 195,
       "majorShType": "P",
       "majorShAge": 63
     },
@@ -282997,7 +282997,7 @@
       ],
       "ni": [
         55,
-        107,
+        108,
         119
       ],
       "cashEq": 1938,
@@ -283024,12 +283024,12 @@
       "wrtBondsNc": 0,
       "redeemPrefCur": 0,
       "redeemPrefNc": 0,
-      "equity": 3543,
-      "equityPriorYear": 3401,
-      "equityPrevQ": 3310,
-      "equityParent": 3538,
-      "equityParentPriorYear": 3396,
-      "equityParentPrevQ": 3305,
+      "equity": 3544,
+      "equityPriorYear": 3402,
+      "equityPrevQ": 3311,
+      "equityParent": 3539,
+      "equityParentPriorYear": 3397,
+      "equityParentPrevQ": 3306,
       "ocf": [
         115,
         64,
@@ -283127,19 +283127,19 @@
       "reportShort": "3Q 2026.09",
       "currency": "USD",
       "rev": [
-        2798,
-        3690,
-        3980
+        2795,
+        3685,
+        3975
       ],
       "op": [
         182,
-        362,
-        569
+        361,
+        568
       ],
       "ni": [
         41,
-        138,
-        200
+        137,
+        199
       ],
       "cashEq": 519,
       "shortFin": 349,
@@ -283147,16 +283147,16 @@
       "fvtplCurrent": 0,
       "shortInv": 0,
       "equityInvest": 119,
-      "investProperty": 1128,
+      "investProperty": 1127,
       "fvtplNoncurrent": 0,
       "fvociCurrent": 0,
       "fvociNoncurrent": 37,
       "longInvest": 0,
-      "shortBorrow": 522,
+      "shortBorrow": 521,
       "curLongDebt": 0,
       "shortBonds": 0,
       "bonds": 0,
-      "longBorrow": 442,
+      "longBorrow": 441,
       "convertBondsCur": 231,
       "convertBondsNc": 0,
       "exchBondsCur": 0,
@@ -283165,12 +283165,12 @@
       "wrtBondsNc": 0,
       "redeemPrefCur": 0,
       "redeemPrefNc": 0,
-      "equity": 5068,
-      "equityPriorYear": 4865,
-      "equityPrevQ": 4888,
-      "equityParent": 4792,
-      "equityParentPriorYear": 4671,
-      "equityParentPrevQ": 4721,
+      "equity": 5062,
+      "equityPriorYear": 4859,
+      "equityPrevQ": 4882,
+      "equityParent": 4786,
+      "equityParentPriorYear": 4665,
+      "equityParentPrevQ": 4715,
       "ocf": [
         23,
         221,
@@ -283193,9 +283193,9 @@
         0,
         0
       ],
-      "niParent": 30,
+      "niParent": 29,
       "niParent3yr": [
-        30,
+        29,
         12,
         -385
       ],
@@ -283210,9 +283210,9 @@
       "ttmLabel": "TTM(2026.9M+2025AR-2025.9M)",
       "qPeriod": "2026.3Q",
       "qRev": [
-        848,
-        970,
-        805
+        847,
+        968,
+        804
       ],
       "qOp": [
         89,
@@ -283231,7 +283231,7 @@
       ],
       "ocfCum": [
         246,
-        117
+        116
       ],
       "qGrowth": {
         "revQoQ": -12.6,
@@ -283251,7 +283251,7 @@
       "treasuryShareRatio": 0.16,
       "price": 922,
       "mcap": 1779,
-      "per": 23.8,
+      "per": 23.9,
       "pbr": 0.37,
       "avgTradingValue20": 0,
       "majorShType": "",
@@ -283268,9 +283268,9 @@
       "reportShort": "3Q 2026.09",
       "currency": "CNY",
       "rev": [
-        5384,
-        7633,
-        10383
+        5386,
+        7635,
+        10386
       ],
       "op": [
         206,
@@ -283278,12 +283278,12 @@
         222
       ],
       "ni": [
-        183,
+        184,
         199,
         297
       ],
-      "cashEq": 1357,
-      "shortFin": 646,
+      "cashEq": 1358,
+      "shortFin": 647,
       "otherCurrentFinAssets": 0,
       "fvtplCurrent": 0,
       "shortInv": 0,
@@ -283306,15 +283306,15 @@
       "wrtBondsNc": 0,
       "redeemPrefCur": 0,
       "redeemPrefNc": 0,
-      "equity": 2927,
-      "equityPriorYear": 2775,
-      "equityPrevQ": 2617,
-      "equityParent": 2927,
-      "equityParentPriorYear": 2775,
-      "equityParentPrevQ": 2617,
+      "equity": 2928,
+      "equityPriorYear": 2776,
+      "equityPrevQ": 2618,
+      "equityParent": 2928,
+      "equityParentPriorYear": 2776,
+      "equityParentPrevQ": 2618,
       "ocf": [
         1784,
-        596,
+        597,
         -902
       ],
       "capex": [
@@ -283337,7 +283337,7 @@
       "niParent": 199,
       "niParent3yr": [
         199,
-        183,
+        184,
         163
       ],
       "niParentTTM": 297,
@@ -283352,7 +283352,7 @@
       "qPeriod": "2026.3Q",
       "qRev": [
         2037,
-        2165,
+        2166,
         1384
       ],
       "qOp": [
@@ -283371,8 +283371,8 @@
         1165
       ],
       "ocfCum": [
-        -2375,
-        -877
+        -2376,
+        -878
       ],
       "qGrowth": {
         "revQoQ": -5.9,
@@ -283426,7 +283426,7 @@
         -45,
         -12
       ],
-      "cashEq": 3266,
+      "cashEq": 3267,
       "shortFin": 0,
       "otherCurrentFinAssets": 0,
       "fvtplCurrent": 0,
@@ -283450,12 +283450,12 @@
       "wrtBondsNc": 0,
       "redeemPrefCur": 0,
       "redeemPrefNc": 0,
-      "equity": 3777,
-      "equityPriorYear": 3758,
-      "equityPrevQ": 3689,
-      "equityParent": 3777,
-      "equityParentPriorYear": 3758,
-      "equityParentPrevQ": 3689,
+      "equity": 3778,
+      "equityPriorYear": 3759,
+      "equityPrevQ": 3690,
+      "equityParent": 3778,
+      "equityParentPriorYear": 3759,
+      "equityParentPrevQ": 3690,
       "ocf": [
         32,
         244,
@@ -283512,7 +283512,7 @@
       "qOCF": [
         -37,
         null,
-        60
+        61
       ],
       "ocfCum": [
         24,
@@ -283553,21 +283553,21 @@
       "reportShort": "3Q 2026.09",
       "currency": "CNY",
       "rev": [
-        9144,
-        9882,
-        10993
+        9147,
+        9885,
+        10997
       ],
       "op": [
-        1595,
+        1596,
         1415,
-        1707
+        1708
       ],
       "ni": [
         1200,
-        991,
+        992,
         1191
       ],
-      "cashEq": 1380,
+      "cashEq": 1381,
       "shortFin": 23,
       "otherCurrentFinAssets": 0,
       "fvtplCurrent": 0,
@@ -283582,7 +283582,7 @@
       "curLongDebt": 510,
       "shortBonds": 0,
       "bonds": 0,
-      "longBorrow": 4523,
+      "longBorrow": 4525,
       "convertBondsCur": 375,
       "convertBondsNc": 0,
       "exchBondsCur": 0,
@@ -283591,21 +283591,21 @@
       "wrtBondsNc": 0,
       "redeemPrefCur": 0,
       "redeemPrefNc": 0,
-      "equity": 13616,
-      "equityPriorYear": 10757,
-      "equityPrevQ": 10517,
-      "equityParent": 10318,
-      "equityParentPriorYear": 8937,
-      "equityParentPrevQ": 8914,
+      "equity": 13620,
+      "equityPriorYear": 10761,
+      "equityPrevQ": 10520,
+      "equityParent": 10321,
+      "equityParentPriorYear": 8939,
+      "equityParentPrevQ": 8917,
       "ocf": [
         402,
-        923,
+        924,
         969
       ],
       "capex": [
         -586,
-        -1248,
-        -3464
+        -1249,
+        -3465
       ],
       "dividendPaid": 0,
       "dividendPaid3yr": [
@@ -283625,7 +283625,7 @@
         971,
         573
       ],
-      "niParentTTM": 764,
+      "niParentTTM": 765,
       "dividendTotal": 532,
       "dividendTotal3yr": [
         532,
@@ -283638,10 +283638,10 @@
       "qRev": [
         2733,
         null,
-        2140
+        2141
       ],
       "qOp": [
-        410,
+        411,
         null,
         289
       ],
@@ -283657,7 +283657,7 @@
       ],
       "ocfCum": [
         1148,
-        1102
+        1103
       ],
       "qGrowth": {
         "revQoQ": null,
@@ -283700,7 +283700,7 @@
       ],
       "op": [
         -681,
-        -621,
+        -622,
         118
       ],
       "ni": [
@@ -283708,7 +283708,7 @@
         -777,
         6
       ],
-      "cashEq": 3319,
+      "cashEq": 3320,
       "shortFin": 0,
       "otherCurrentFinAssets": 0,
       "fvtplCurrent": 0,
@@ -283732,15 +283732,15 @@
       "wrtBondsNc": 0,
       "redeemPrefCur": 0,
       "redeemPrefNc": 0,
-      "equity": 4226,
-      "equityPriorYear": 2606,
-      "equityPrevQ": 2125,
-      "equityParent": 4224,
-      "equityParentPriorYear": 2605,
-      "equityParentPrevQ": 2125,
+      "equity": 4227,
+      "equityPriorYear": 2607,
+      "equityPrevQ": 2126,
+      "equityParent": 4226,
+      "equityParentPriorYear": 2606,
+      "equityParentPrevQ": 2126,
       "ocf": [
         -374,
-        -656,
+        -657,
         -593
       ],
       "capex": [
@@ -283760,9 +283760,9 @@
         0,
         0
       ],
-      "niParent": -777,
+      "niParent": -778,
       "niParent3yr": [
-        -777,
+        -778,
         -502,
         -867
       ],
@@ -283818,7 +283818,7 @@
       "treasuryShareRatio": 0.01,
       "price": 1450,
       "mcap": 867,
-      "per": 208.8,
+      "per": 208.7,
       "pbr": 0.21,
       "avgTradingValue20": 2,
       "majorShType": "",
@@ -283875,10 +283875,10 @@
       "redeemPrefNc": 0,
       "equity": 2432,
       "equityPriorYear": 2398,
-      "equityPrevQ": 2350,
+      "equityPrevQ": 2351,
       "equityParent": 2432,
       "equityParentPriorYear": 2398,
-      "equityParentPrevQ": 2350,
+      "equityParentPrevQ": 2351,
       "ocf": [
         235,
         46,
@@ -283976,32 +283976,32 @@
       "reportShort": "3Q 2026.09",
       "currency": "USD",
       "rev": [
-        1101,
+        1100,
         293,
         309
       ],
       "op": [
         -41,
-        -595,
+        -594,
         -593
       ],
       "ni": [
         -11,
-        -780,
-        -1006
+        -779,
+        -1004
       ],
-      "cashEq": 1928,
+      "cashEq": 1925,
       "shortFin": 0,
       "otherCurrentFinAssets": 87,
       "fvtplCurrent": 490,
       "shortInv": 0,
-      "equityInvest": 907,
+      "equityInvest": 906,
       "investProperty": 0,
-      "fvtplNoncurrent": 284,
+      "fvtplNoncurrent": 283,
       "fvociCurrent": 0,
       "fvociNoncurrent": 0,
       "longInvest": 0,
-      "shortBorrow": 434,
+      "shortBorrow": 433,
       "curLongDebt": 0,
       "shortBonds": 0,
       "bonds": 0,
@@ -284014,15 +284014,15 @@
       "wrtBondsNc": 0,
       "redeemPrefCur": 0,
       "redeemPrefNc": 0,
-      "equity": 4968,
-      "equityPriorYear": 5197,
-      "equityPrevQ": 5741,
-      "equityParent": 4805,
-      "equityParentPriorYear": 5185,
-      "equityParentPrevQ": 5726,
+      "equity": 4962,
+      "equityPriorYear": 5191,
+      "equityPrevQ": 5734,
+      "equityParent": 4799,
+      "equityParentPriorYear": 5178,
+      "equityParentPrevQ": 5719,
       "ocf": [
         181,
-        -272,
+        -271,
         -187
       ],
       "capex": [
@@ -284034,7 +284034,7 @@
       "dividendPaid3yr": [
         0,
         0,
-        304
+        303
       ],
       "sharesBuyback": 0,
       "sharesBuyback3yr": [
@@ -284042,13 +284042,13 @@
         0,
         24
       ],
-      "niParent": -771,
+      "niParent": -770,
       "niParent3yr": [
-        -771,
+        -770,
         -3,
         -32
       ],
-      "niParentTTM": -1000,
+      "niParentTTM": -999,
       "dividendTotal": 0,
       "dividendTotal3yr": [
         0,
@@ -284065,12 +284065,12 @@
       ],
       "qOp": [
         -71,
-        -213,
+        -212,
         -131
       ],
       "qNI": [
         -86,
-        -342,
+        -341,
         -108
       ],
       "qOCF": [
@@ -284101,7 +284101,7 @@
       "price": 2935,
       "mcap": 1032,
       "per": 0.0,
-      "pbr": 0.21,
+      "pbr": 0.22,
       "avgTradingValue20": 3,
       "majorShType": "C",
       "majorShAge": 65,
@@ -284119,14 +284119,14 @@
       "reportShort": "3Q 2026.09",
       "currency": "USD",
       "rev": [
-        1784,
-        2035,
-        1845
+        1782,
+        2033,
+        1843
       ],
       "op": [
         184,
-        351,
-        263
+        350,
+        262
       ],
       "ni": [
         192,
@@ -284144,7 +284144,7 @@
       "fvociCurrent": 0,
       "fvociNoncurrent": 0,
       "longInvest": 0,
-      "shortBorrow": 138,
+      "shortBorrow": 137,
       "curLongDebt": 6,
       "shortBonds": 0,
       "bonds": 0,
@@ -284157,12 +284157,12 @@
       "wrtBondsNc": 0,
       "redeemPrefCur": 0,
       "redeemPrefNc": 0,
-      "equity": 1642,
-      "equityPriorYear": 1531,
-      "equityPrevQ": 1475,
-      "equityParent": 1642,
-      "equityParentPriorYear": 1531,
-      "equityParentPrevQ": 1475,
+      "equity": 1640,
+      "equityPriorYear": 1530,
+      "equityPrevQ": 1473,
+      "equityParent": 1640,
+      "equityParentPriorYear": 1530,
+      "equityParentPrevQ": 1473,
       "ocf": [
         126,
         208,
@@ -284203,17 +284203,17 @@
       "qPeriod": "2026.3Q",
       "qRev": [
         428,
-        462,
-        596
+        461,
+        595
       ],
       "qOp": [
         48,
         78,
-        128
+        127
       ],
       "qNI": [
         -13,
-        60,
+        59,
         106
       ],
       "qOCF": [
@@ -284268,15 +284268,15 @@
       ],
       "op": [
         -215,
-        -210,
-        -297
+        -209,
+        -296
       ],
       "ni": [
-        -331,
-        -1808,
-        -491
+        -330,
+        -1806,
+        -490
       ],
-      "cashEq": 590,
+      "cashEq": 589,
       "shortFin": 0,
       "otherCurrentFinAssets": 0,
       "fvtplCurrent": 0,
@@ -284292,7 +284292,7 @@
       "shortBonds": 0,
       "bonds": 0,
       "longBorrow": 0,
-      "convertBondsCur": 596,
+      "convertBondsCur": 595,
       "convertBondsNc": 0,
       "exchBondsCur": 0,
       "exchBondsNc": 0,
@@ -284300,12 +284300,12 @@
       "wrtBondsNc": 0,
       "redeemPrefCur": 0,
       "redeemPrefNc": 0,
-      "equity": 2903,
+      "equity": 2899,
       "equityPriorYear": 596,
-      "equityPrevQ": 1756,
-      "equityParent": 2903,
+      "equityPrevQ": 1753,
+      "equityParent": 2899,
       "equityParentPriorYear": 596,
-      "equityParentPrevQ": 1756,
+      "equityParentPrevQ": 1753,
       "ocf": [
         -200,
         -225,
@@ -284328,13 +284328,13 @@
         0,
         0
       ],
-      "niParent": -1808,
+      "niParent": -1806,
       "niParent3yr": [
-        -1808,
-        -331,
+        -1806,
+        -330,
         -176
       ],
-      "niParentTTM": -1808,
+      "niParentTTM": -1806,
       "dividendTotal": 0,
       "dividendTotal3yr": [
         0,
@@ -284355,8 +284355,8 @@
         -34
       ],
       "qNI": [
-        1132,
-        447,
+        1131,
+        446,
         -59
       ],
       "qOCF": [
@@ -284387,7 +284387,7 @@
       "price": 10630,
       "mcap": 9032,
       "per": 0.0,
-      "pbr": 3.11,
+      "pbr": 3.12,
       "avgTradingValue20": 367,
       "majorShType": "C",
       "majorShAge": null
@@ -284544,9 +284544,9 @@
       "reportShort": "3Q 2026.09",
       "currency": "USD",
       "rev": [
-        839,
-        1056,
-        1039
+        838,
+        1055,
+        1038
       ],
       "op": [
         151,
@@ -284554,12 +284554,12 @@
         142
       ],
       "ni": [
-        81,
+        80,
         74,
         82
       ],
       "cashEq": 123,
-      "shortFin": 629,
+      "shortFin": 628,
       "otherCurrentFinAssets": 14,
       "fvtplCurrent": 0,
       "shortInv": 0,
@@ -284582,16 +284582,16 @@
       "wrtBondsNc": 0,
       "redeemPrefCur": 0,
       "redeemPrefNc": 0,
-      "equity": 1418,
-      "equityPriorYear": 1476,
-      "equityPrevQ": 1524,
-      "equityParent": 1394,
-      "equityParentPriorYear": 1453,
-      "equityParentPrevQ": 1499,
+      "equity": 1416,
+      "equityPriorYear": 1474,
+      "equityPrevQ": 1522,
+      "equityParent": 1393,
+      "equityParentPriorYear": 1451,
+      "equityParentPrevQ": 1497,
       "ocf": [
-        215,
+        214,
         193,
-        208
+        207
       ],
       "capex": [
         -9,
@@ -284614,7 +284614,7 @@
       "niParent3yr": [
         80,
         84,
-        226
+        225
       ],
       "niParentTTM": 86,
       "dividendTotal": 73,
@@ -284688,8 +284688,8 @@
       "currency": "USD",
       "rev": [
         427,
-        556,
-        519
+        555,
+        518
       ],
       "op": [
         -51,
@@ -284727,7 +284727,7 @@
       "redeemPrefNc": 0,
       "equity": 277,
       "equityPriorYear": 239,
-      "equityPrevQ": 241,
+      "equityPrevQ": 240,
       "equityParent": 277,
       "equityParentPriorYear": 254,
       "equityParentPrevQ": 253,
@@ -284812,7 +284812,7 @@
       "price": 4070,
       "mcap": 783,
       "per": 33.3,
-      "pbr": 2.82,
+      "pbr": 2.83,
       "avgTradingValue20": 19,
       "majorShType": "C",
       "majorShAge": 74,
@@ -284835,16 +284835,16 @@
         240
       ],
       "op": [
-        -629,
-        -641,
-        -862
+        -628,
+        -640,
+        -861
       ],
       "ni": [
-        -552,
+        -551,
         40,
-        -1132
+        -1131
       ],
-      "cashEq": 543,
+      "cashEq": 542,
       "shortFin": 0,
       "otherCurrentFinAssets": 28,
       "fvtplCurrent": 0,
@@ -284856,10 +284856,10 @@
       "fvociNoncurrent": 0,
       "longInvest": 0,
       "shortBorrow": 0,
-      "curLongDebt": 689,
+      "curLongDebt": 688,
       "shortBonds": 0,
       "bonds": 0,
-      "longBorrow": 189,
+      "longBorrow": 188,
       "convertBondsCur": 0,
       "convertBondsNc": 0,
       "exchBondsCur": 0,
@@ -284868,20 +284868,20 @@
       "wrtBondsNc": 0,
       "redeemPrefCur": 0,
       "redeemPrefNc": 0,
-      "equity": 4369,
-      "equityPriorYear": 5004,
-      "equityPrevQ": 5004,
-      "equityParent": 3742,
-      "equityParentPriorYear": 4046,
-      "equityParentPrevQ": 4046,
+      "equity": 4364,
+      "equityPriorYear": 4998,
+      "equityPrevQ": 4998,
+      "equityParent": 3738,
+      "equityParentPriorYear": 4041,
+      "equityParentPrevQ": 4041,
       "ocf": [
         -481,
         -496,
-        -514
+        -513
       ],
       "capex": [
         -201,
-        -388,
+        -387,
         -55
       ],
       "dividendPaid": 0,
@@ -284896,13 +284896,13 @@
         0,
         0
       ],
-      "niParent": -843,
+      "niParent": -842,
       "niParent3yr": [
-        -843,
+        -842,
         212,
-        -330
+        -329
       ],
-      "niParentTTM": -843,
+      "niParentTTM": -842,
       "dividendTotal": 0,
       "dividendTotal3yr": [
         0,
@@ -284913,17 +284913,17 @@
       "ttmLabel": "",
       "qPeriod": "2026.4Q",
       "qRev": [
-        141,
+        140,
         5,
         53
       ],
       "qOp": [
-        -207,
-        -246,
+        -206,
+        -245,
         -136
       ],
       "qNI": [
-        -474,
+        -473,
         -274,
         -87
       ],
@@ -284933,7 +284933,7 @@
         -41
       ],
       "ocfCum": [
-        -514,
+        -513,
         -496
       ],
       "qGrowth": {
@@ -284976,18 +284976,18 @@
         60
       ],
       "op": [
-        -392,
-        -237,
+        -391,
+        -236,
         -188
       ],
       "ni": [
         -400,
-        -299,
+        -298,
         -210
       ],
-      "cashEq": 241,
+      "cashEq": 240,
       "shortFin": 29,
-      "otherCurrentFinAssets": 105,
+      "otherCurrentFinAssets": 104,
       "fvtplCurrent": 0,
       "shortInv": 0,
       "equityInvest": 0,
@@ -285010,10 +285010,10 @@
       "redeemPrefCur": 0,
       "redeemPrefNc": 0,
       "equity": 457,
-      "equityPriorYear": 551,
+      "equityPriorYear": 550,
       "equityPrevQ": 624,
       "equityParent": 457,
-      "equityParentPriorYear": 551,
+      "equityParentPriorYear": 550,
       "equityParentPrevQ": 624,
       "ocf": [
         -382,
@@ -285037,13 +285037,13 @@
         0,
         0
       ],
-      "niParent": -299,
+      "niParent": -298,
       "niParent3yr": [
-        -299,
+        -298,
         -400,
         -546
       ],
-      "niParentTTM": -299,
+      "niParentTTM": -298,
       "dividendTotal": 0,
       "dividendTotal3yr": [
         0,
@@ -285074,8 +285074,8 @@
         -63
       ],
       "ocfCum": [
-        -112,
-        -183
+        -111,
+        -182
       ],
       "qGrowth": {
         "revQoQ": 323.5,
@@ -285127,7 +285127,7 @@
         -54
       ],
       "cashEq": 12,
-      "shortFin": 314,
+      "shortFin": 313,
       "otherCurrentFinAssets": 5,
       "fvtplCurrent": 0,
       "shortInv": 0,
@@ -285150,10 +285150,10 @@
       "wrtBondsNc": 0,
       "redeemPrefCur": 0,
       "redeemPrefNc": 0,
-      "equity": 309,
+      "equity": 308,
       "equityPriorYear": 24,
       "equityPrevQ": 24,
-      "equityParent": 309,
+      "equityParent": 308,
       "equityParentPriorYear": 24,
       "equityParentPrevQ": 24,
       "ocf": [
@@ -285255,7 +285255,7 @@
       "rev": [
         0,
         0,
-        134
+        133
       ],
       "op": [
         0,
@@ -285265,9 +285265,9 @@
       "ni": [
         0,
         0,
-        -49
+        -48
       ],
-      "cashEq": 170,
+      "cashEq": 169,
       "shortFin": 0,
       "otherCurrentFinAssets": 8,
       "fvtplCurrent": 0,
@@ -285378,7 +285378,7 @@
       "price": 27400,
       "mcap": 13548,
       "per": 0.0,
-      "pbr": 19.4,
+      "pbr": 19.42,
       "avgTradingValue20": 133,
       "majorShType": "P",
       "majorShAge": 57
